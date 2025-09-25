@@ -12,6 +12,7 @@ BorderXP dynamically scales the world border based on players’ XP and keeps on
 - [Features](./2.-Features)
 - [Commands](./3.-Commands)
 - [Permissions](./4.-Permissions)
+- [Configuration](./5.-Configuration)
 
 
 

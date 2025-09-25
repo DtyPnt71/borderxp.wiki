@@ -15,5 +15,5 @@ BorderXP dynamically scales the world border based on players’ XP and keeps on
 - [Configuration](./5.-Configuration)
 
 
-![alt](url)
+![alt](https://github.com/DtyPnt71/brnsvr-logos/blob/main/screensboder/Bild_2025-09-25_205914631.png?raw=true)
 

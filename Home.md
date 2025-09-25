@@ -7,13 +7,10 @@ Welcome to the **BorderXP** wiki.
 BorderXP dynamically scales the world border based on players’ XP and keeps online players consistent with a single **global XP target**. Admins can choose how that target is computed, adjust the border center (including **“here”** at your current location), and toggle periodic updates.
 
 **Pages**
-- [Introduction](./Introduction)
-- [Features](./Features)
-- [Commands](./Commands)
-- [Permissions](./Permissions)
-- [Examples](./Examples)
-- [FAQ](./FAQ)
-- [Troubleshooting](./Troubleshooting)
-- [Changelog](./Changelog)
+- [Introduction](./1.Introduction)
+- [Features](./2. Features)
+- [Commands](./3. Commands)
+- [Permissions](./4. Permissions)
+
 
 

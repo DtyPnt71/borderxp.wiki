@@ -1,1 +1,1 @@
-coming soon
+View Tabs on the right, to explore!
